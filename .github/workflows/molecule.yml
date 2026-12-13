@@ -40,6 +40,10 @@ jobs:
             tag: "9"
           - image: "fedora"
             tag: "latest"
+          - image: "opensuse"
+            tag: "latest"
+          - image: "opensuse"
+            tag: "16.1"
     steps:
       - name: checkout
         uses: actions/checkout@v5

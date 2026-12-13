@@ -28,6 +28,10 @@ molecule:
         tag: "9"
       - image: "fedora"
         tag: "latest"
+      - image: "opensuse"
+        tag: "latest"
+      - image: "opensuse"
+        tag: "16.1"
 
 galaxy:
   image: python:3.13
